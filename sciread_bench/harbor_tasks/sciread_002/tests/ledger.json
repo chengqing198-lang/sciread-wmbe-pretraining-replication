@@ -1,0 +1,27 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "100",
+        "contexts": [
+          [
+            "ecosystem",
+            "marine",
+            "million",
+            "part",
+            "play",
+            "years"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "100"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": []
+  },
+  "draft_friction": 0.43839506858058264,
+  "retention_floor": 0.125
+}
