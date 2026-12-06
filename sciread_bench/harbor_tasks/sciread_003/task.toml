@@ -1,0 +1,28 @@
+schema_version = "1.4"
+artifacts = ["/workspace/submission/revised.md"]
+
+[task]
+name = "sciread/sciread-003"
+id = "sciread_003"
+category = "cat1_expert_postedit"
+difficulty = "hard"
+authors = [{ name = "Chenchen Wang", email = "wangchengzhi22@mails.ucas.ac.cn" }]
+
+[metadata]
+category = "cat1_expert_postedit"
+difficulty = "hard"
+
+[agent]
+timeout_sec = 180
+
+[verifier]
+timeout_sec = 180
+environment_mode = "separate"
+user = "root"
+
+[environment]
+network = false
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+timeout_sec = 180
