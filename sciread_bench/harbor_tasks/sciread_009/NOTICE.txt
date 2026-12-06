@@ -1,0 +1,8 @@
+Shared neural underpinnings of multisensory integration and trial-by-trial perceptual recalibration in humans
+
+Source authors: Hame Park, Christoph Kayser
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6660215.1/PMC6660215.1.xml
+
+License: http://creativecommons.org/licenses/by/4.0/
+
+BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.
