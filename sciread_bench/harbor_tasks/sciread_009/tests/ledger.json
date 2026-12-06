@@ -1,0 +1,19 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "Only one area retains the combined sensory representation.",
+        "patterns": [
+          "\\bone\\b|\\b1\\b",
+          "(?:maintain|retain|represent)"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.5098486991417798,
+  "retention_floor": 0.125
+}
