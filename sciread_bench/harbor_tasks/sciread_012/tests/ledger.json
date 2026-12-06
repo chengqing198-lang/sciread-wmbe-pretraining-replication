@@ -1,0 +1,23 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [
+      "1980",
+      "2016",
+      "45"
+    ],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "The mortality series spans 1980 to 2016.",
+        "patterns": [
+          "1980",
+          "2016"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.4533328600468045,
+  "retention_floor": 0.125
+}
