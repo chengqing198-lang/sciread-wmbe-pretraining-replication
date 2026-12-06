@@ -1,0 +1,23 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [
+      "15",
+      "30",
+      "32"
+    ],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "Participants chose between two tilt directions.",
+        "patterns": [
+          "\\btwo\\b|\\b2\\b",
+          "direction|alternative"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.4351945200722318,
+  "retention_floor": 0.125
+}
