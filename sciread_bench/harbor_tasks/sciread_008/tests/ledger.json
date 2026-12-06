@@ -1,0 +1,19 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "The cells form groups along two body axes.",
+        "patterns": [
+          "\\btwo\\b|\\b2\\b",
+          "axes|axis"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.5594753385414047,
+  "retention_floor": 0
+}
