@@ -1,0 +1,204 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "1",
+        "contexts": [
+          [
+            "calculated",
+            "factorial",
+            "integers",
+            "positive",
+            "product"
+          ],
+          [
+            "calculate",
+            "cdots",
+            "factorial",
+            "let",
+            "perspective",
+            "put",
+            "times"
+          ],
+          [
+            "arrange",
+            "cards",
+            "deck",
+            "four",
+            "times",
+            "unique",
+            "ways"
+          ]
+        ]
+      },
+      {
+        "quantity": "24",
+        "contexts": [
+          [
+            "arrange",
+            "cards",
+            "deck",
+            "four",
+            "times",
+            "unique",
+            "ways"
+          ]
+        ]
+      },
+      {
+        "quantity": "4",
+        "contexts": [
+          [
+            "aces",
+            "four",
+            "number",
+            "order",
+            "ways"
+          ],
+          [
+            "arrange",
+            "cards",
+            "deck",
+            "four",
+            "times",
+            "unique",
+            "ways"
+          ]
+        ]
+      },
+      {
+        "quantity": "50",
+        "contexts": [
+          [
+            "calculate",
+            "cdots",
+            "factorial",
+            "let",
+            "perspective",
+            "put",
+            "times"
+          ]
+        ]
+      },
+      {
+        "quantity": "51",
+        "contexts": [
+          [
+            "calculate",
+            "cdots",
+            "factorial",
+            "let",
+            "perspective",
+            "put",
+            "times"
+          ]
+        ]
+      },
+      {
+        "quantity": "52",
+        "contexts": [
+          [
+            "cards",
+            "deck",
+            "different",
+            "distinct",
+            "items",
+            "number",
+            "permutations",
+            "sorted",
+            "standard",
+            "ways"
+          ],
+          [
+            "calculated",
+            "factorial",
+            "integers",
+            "positive",
+            "product"
+          ],
+          [
+            "expressed",
+            "mathematically"
+          ],
+          [
+            "calculate",
+            "cdots",
+            "factorial",
+            "let",
+            "perspective",
+            "put",
+            "times"
+          ],
+          [
+            "cards",
+            "deck",
+            "extending",
+            "full",
+            "magnitude",
+            "permutations",
+            "possible",
+            "sheer"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "67",
+      "8",
+      "8.0658",
+      "80,658,175,174,274,725,427,825,728,754,515,808,387,287,537,829,744,677,742,684,384,205,269,043,575,712,847,568,751,427,668,455,327,478,671,278,225,808,977,442,757,884,697,245,482,372,887,248,308,220,991,688,734,465,279"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": []
+  },
+  "draft_friction": 0.35011062221773726,
+  "retention_floor": 0.0
+}
