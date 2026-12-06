@@ -1,0 +1,27 @@
+{
+  "title": "Optical estimation of absolute membrane potential using fluorescence lifetime imaging",
+  "authors": [
+    "Julia R Lazzari-Dean",
+    "Anneliese MM Gest",
+    "Evan W Miller"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "draft": "All cells maintain ionic gradients across their plasma membranes, producing transmembrane potentials (Vmem). Mounting evidence suggests a relationship between resting Vmem and the physiology of non-excitable cells with implications in diverse areas, including cancer, cellular differentiation, and body patterning. A lack of non-invasive methods to record absolute Vmem limits our understanding of this fundamental signal. To address this need, we developed a fluorescence lifetime-based approach (VF-FLIM) to visualize and optically quantify Vmem with single-cell resolution in mammalian cell culture. Using VF-FLIM, we report Vmem distributions over thousands of cells, a 100-fold improvement relative to electrophysiological approaches. In human carcinoma cells, we visualize the voltage response to growth factor stimulation, stably recording a 10–15 mV hyperpolarization over minutes. Using pharmacological inhibitors, we identify the source of the hyperpolarization as the Ca2+-activated K+ channel KCa3.1. The ability to optically quantify absolute Vmem with cellular resolution will allow a re-examination of its signaling roles.",
+  "doi": "10.7554/elife.44522",
+  "pmcid": "PMC6814365",
+  "xml_sha256": "0f00fc46b14bbe72f685887d308b140820c1ee8159bf78e9737bf1ac0d3e3c62",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6814365.1/PMC6814365.1.xml",
+  "source_group": "5f854a1ca319f1db2e254f75",
+  "explicit": [
+    {
+      "name": "The method measured cells a hundred times faster than electrodes.",
+      "patterns": [
+        "hundred|100",
+        "faster|fold"
+      ]
+    }
+  ],
+  "provenance": "BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.",
+  "digest_paragraphs": 6,
+  "category": "cat2_lay_adaptation"
+}
