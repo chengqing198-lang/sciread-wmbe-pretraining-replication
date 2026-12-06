@@ -1,0 +1,22 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [
+      "2",
+      "449"
+    ],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "The six members of the MiR34/449 family regulate spinal neurons.",
+        "patterns": [
+          "\\bsix\\b|\\b6\\b",
+          "microRNA|MiR34"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.5577376312698387,
+  "retention_floor": 0.125
+}
