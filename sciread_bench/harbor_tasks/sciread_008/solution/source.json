@@ -1,0 +1,35 @@
+{
+  "title": "Multi-view light-sheet imaging and tracking with the MaMuT software reveals the cell lineage of a direct developing arthropod limb",
+  "authors": [
+    "Carsten Wolff",
+    "Jean-Yves Tinevez",
+    "Tobias Pietzsch",
+    "Evangelia Stamataki",
+    "Benjamin Harich",
+    "Léo Guignard",
+    "Stephan Preibisch",
+    "Spencer Shorte",
+    "Philipp J Keller",
+    "Pavel Tomancak",
+    "Anastasios Pavlopoulos"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "draft": "During development, coordinated cell behaviors orchestrate tissue and organ morphogenesis. Detailed descriptions of cell lineages and behaviors provide a powerful framework to elucidate the mechanisms of morphogenesis. To study the cellular basis of limb development, we imaged transgenic fluorescently-labeled embryos from the crustacean Parhyale hawaiensis with multi-view light-sheet microscopy at high spatiotemporal resolution over several days of embryogenesis. The cell lineage of outgrowing thoracic limbs was reconstructed at single-cell resolution with new software called Massive Multi-view Tracker (MaMuT). In silico clonal analyses suggested that the early limb primordium becomes subdivided into anterior-posterior and dorsal-ventral compartments whose boundaries intersect at the distal tip of the growing limb. Limb-bud formation is associated with spatial modulation of cell proliferation, while limb elongation is also driven by preferential orientation of cell divisions along the proximal-distal growth axis. Cellular reconstructions were predictive of the expression patterns of limb development genes including the BMP morphogen Decapentaplegic.",
+  "doi": "10.7554/elife.34410",
+  "pmcid": "PMC5929908",
+  "xml_sha256": "aa87d2a8585f64a44374c34eb6db8dc1440e066cafa1751ed52f99b29448ddaa",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5929908.1/PMC5929908.1.xml",
+  "source_group": "94105a8872410c0648ddc02c",
+  "explicit": [
+    {
+      "name": "The cells form groups along two body axes.",
+      "patterns": [
+        "\\btwo\\b|\\b2\\b",
+        "axes|axis"
+      ]
+    }
+  ],
+  "provenance": "BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.",
+  "digest_paragraphs": 5,
+  "category": "cat2_lay_adaptation"
+}
