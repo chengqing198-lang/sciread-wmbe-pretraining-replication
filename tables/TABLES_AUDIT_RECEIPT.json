@@ -1,0 +1,86 @@
+{
+  "tables": {
+    "tableS1_onestop_and_potec_full_metrics.csv": {
+      "sha256": "7c1378e3074df961ecaee06471e10c4db21a126d588bd10151694716a736fc03",
+      "rows": 87,
+      "columns": 29
+    },
+    "tableS2_fullpaper_surface_and_scale_ablations.csv": {
+      "sha256": "208f10f5b0db827581e92e86d45525ca74e2c0170936c24836a2f8a01419adf2",
+      "rows": 198,
+      "columns": 22
+    },
+    "table1_eyetracking_and_peer_review.csv": {
+      "sha256": "fca3031316eebd8a5ce09426cb88b8050f5ca0f1a5d54910552b5cbef28cc92c",
+      "rows": 20,
+      "columns": 13
+    },
+    "tableS3_harbor_gate_breakdown_and_paired_diffs.csv": {
+      "sha256": "4d8064e61ee283e468de94b1b8450de944dd3621c4f610c243b9f3436fb0a32a",
+      "rows": 1562,
+      "columns": 56
+    },
+    "table2_sciread_bench_verification.csv": {
+      "sha256": "0878f90ba865558b3f70e5695c24af4c64418b5e9c15831d8cc36745e30cb8d5",
+      "rows": 26,
+      "columns": 14
+    },
+    "tableS4_pretraining_18cohorts_wmbe_summary.csv": {
+      "sha256": "25a20cb00e6f289c29d2cf93dd16b0972437ba1adee1bd2ae83b60f71d88c364",
+      "rows": 18,
+      "columns": 37
+    },
+    "tableS5_pretraining_28_controlled_contrasts.csv": {
+      "sha256": "41a9377a8db57be9f1d13f8933cbf33b881dbb9fc27372f99dc0efff041cf9f0",
+      "rows": 28,
+      "columns": 20
+    },
+    "tableS6_curation_and_terminal_gradients.csv": {
+      "sha256": "ddd8dc4cc858b9e9276a9782c7429db8ad23abf56d315bbbefe9b6c38dfe3c4c",
+      "rows": 22,
+      "columns": 22
+    },
+    "tableS7_checkpoint_19_lineage_seed_metrics.csv": {
+      "sha256": "7b8c5effe0f9f9b0cc87817197069e15fbdc52ae712e26e2c036a14a3e10acb4",
+      "rows": 19,
+      "columns": 33
+    },
+    "tableS8_causal_contrasts_paired_and_welch.csv": {
+      "sha256": "07829c2229b8e69f6e4ddbc8bd5653080aa42fe1200f7f474346f8852316d812",
+      "rows": 56,
+      "columns": 10
+    },
+    "table3_pretraining_collapse_and_recursive_cpt.csv": {
+      "sha256": "81f0af03af807877ef07212dd415116c5c30f8998705349d6559c1bb37bb1806",
+      "rows": 50,
+      "columns": 7
+    }
+  },
+  "upstream_sources": {
+    "eye_tracking/eye_metrics.csv": "96a5c27ce8edbd9ed4640b46b09d410c6ac8df07355764efc8c838825e25c7ab",
+    "eye_tracking/potec_transfer.csv": "272ab6061182f106f0bdfc23e41059377885bc49a75cdea348b84159da573f91",
+    "eye_tracking/paired_reading_contrasts.csv": "1455c6cf049853ffbac9b024551bdb93a454b695a5f464220e7e8874ca6d2567",
+    "fullpaper_peer_review/table_fullpaper_vs_abstract_clarity.csv": "1433b4bffc36ce927bb76a3692dbc5ba339477d7aca6e1883355c5a3422616e9",
+    "fullpaper_peer_review/paired_contrasts.csv": "4cc877d795c7a07532ba17c8f626a6ea11c6936e39b293f15a9fae103a3a44d5",
+    "scripts_figures/table_inputs/PHASE1B_VERIFICATION_RECEIPT.json": "4509c4372d9051ed6539cc85df982394865351c0c7b666b821b46cfd431cbdc8",
+    "eye_tracking/calibration.json": "faebce71ff8b3287807b31c2b1befee5d23cb45d92a4fc5accc9a269947ebea9",
+    "sciread_bench/harbor_v1_eval/fixture_summary.csv": "93f273948824ee0819a4a6f1df67c71078f84ad603fe543fed530e20c0495ab5",
+    "sciread_bench/harbor_v1_eval/external_ranking.csv": "7ab506cf68d375fb31a7a055f7b43a70ad3ad3f4d6f70783b28419526566c929",
+    "sciread_bench/harbor_v1_eval/paired_policy_pass_differences.csv": "f3dbce587b7a50d40bcea3f5e3fb890fb7c3c1d5e677e0bb0cec8fb3f81431a1",
+    "sciread_bench/harbor_v1_eval/fixture_runs.csv": "6933ae2b51de70402a81ddf5e99c40ae5922c729964f3e13aa1c4f982362dfd1",
+    "sciread_bench/harbor_v1_eval/external_rows.csv": "a3bb97d55e46905672ac253bd16f737d5f1dd66d7734f5c9a4957321ef4b246d",
+    "scripts_figures/table_inputs/pretraining/table1_pretraining_wmbe_cohort_summary.csv": "2d6a28dcc93eb572b0a7e47cd31e4946cbaeb09ea5319694fb81e8c59210faef",
+    "scripts_figures/table_inputs/pretraining/table2_pretraining_wmbe_controlled_contrasts.csv": "ef1e680d5ea5cf12bc46a0b75b1d95c2d791f1a090fe419de1a55bff57cda826",
+    "scripts_figures/table_inputs/pretraining/table3_gradient_starvation_summary.csv": "58de3ef99d5a28f266b2be89945515996e028450865d6d1d2a6e32bc028701b8",
+    "pretraining_collapse/results_spark_full/stageC_cpt_receipts.json": "ba20b785a55246d0d2d3b2b0fea42bf80edc94cec008d1799538ffc821f6d3e7",
+    "pretraining_collapse/results_spark_full/stageA_curation_summary.json": "b3ae7c73ea741ed8a5bc19cd6169a2572e0f05c411e39ee98eb26914cec96345",
+    "scripts_figures/table_inputs/pretraining/table4_checkpoint_seed_level_metrics.csv": "6117f0976f628894a06ac590e53eb98ca1a58bd171030374a40d27ec2cade145",
+    "scripts_figures/table_inputs/pretraining/table5_arm_summary_dissociation_and_l3.csv": "8cface5267f3385a652f1a9e78de3794c0658150b20ffd395c1690f9c038967f",
+    "scripts_figures/table_inputs/pretraining/table3b_gradient_paired_contrasts.csv": "91cea8807ce61d41975eedbbbd9e24f70ecad99dc510fbcf5048bc93aaa92967",
+    "pretraining_collapse/results_spark_full/stageD_checkpoint_evaluations.json": "14fe36c0e05ab87c68f42c74a6e590f796024cd1398b82ec2fdd2bdb7a08f759",
+    "scripts_figures/table_inputs/pretraining/table6_seed_paired_causal_contrasts.csv": "0fb67b11758a485875f301bbe6f549008ea95466be6848605abad46c7a654b75",
+    "scripts_figures/table_inputs/PHASE2_VERIFICATION_RECEIPT.json": "32928b0472f8ec5bf20739f37278039b0c398b7412138dca96852272aa01fa85"
+  },
+  "precision": "CSV values retained as source strings; JSON decimals parsed without binary conversion.",
+  "upstream_audit": "Each data source matched its upstream publication receipt."
+}
