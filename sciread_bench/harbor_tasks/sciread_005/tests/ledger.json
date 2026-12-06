@@ -1,0 +1,57 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "2006",
+        "contexts": [
+          [
+            "astronomical",
+            "downgrading",
+            "iau",
+            "international",
+            "planetary",
+            "pluto",
+            "reclassified",
+            "status",
+            "union"
+          ],
+          [
+            "definition",
+            "develop",
+            "formed",
+            "group",
+            "iau",
+            "meeting",
+            "new",
+            "planets",
+            "working"
+          ],
+          [
+            "adopted",
+            "definition",
+            "dwarf",
+            "iau",
+            "new",
+            "officially",
+            "planet",
+            "pluto",
+            "recognized"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "1",
+      "2",
+      "2006",
+      "3"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": [
+      "2000s"
+    ]
+  },
+  "draft_friction": 0.3118643240974067,
+  "retention_floor": 0.125
+}
