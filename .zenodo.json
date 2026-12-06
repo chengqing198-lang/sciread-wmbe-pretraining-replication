@@ -1,0 +1,33 @@
+{
+  "upload_type": "software",
+  "title": "Working-Memory Readability in Scientific Prose: Executable Dual-Scale Benchmarking and the Limits of Synthetic Pretraining Curation — Replication Package",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Offline replication software and audited results for dual-scale working-memory readability scoring, executable scientific editing, and recursive continued pretraining.",
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "language": "eng",
+  "keywords": [
+    "scientific prose",
+    "working memory",
+    "readability",
+    "continued pretraining",
+    "scientific editing"
+  ],
+  "notes": "Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. AI declaration: During the preparation of this work, the author used generative AI and AI-assisted tools solely to assist with software coding and to improve manuscript readability and language clarity. After using these tools, the author reviewed, verified, and edited all code and text as needed and takes full responsibility for the content of the publication.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24891090",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}

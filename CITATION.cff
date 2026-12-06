@@ -1,0 +1,19 @@
+cff-version: "1.2.0"
+message: "Please cite this software using the metadata in this file."
+title: "Working-Memory Readability in Scientific Prose: Executable Dual-Scale Benchmarking and the Limits of Synthetic Pretraining Curation — Replication Package"
+type: software
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/sciread-wmbe-pretraining-replication"
+authors:
+  - given-names: Chenchen
+    family-names: Wang
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: "wangchengzhi22@mails.ucas.ac.cn"
+abstract: >-
+  Offline replication software and audited results for dual-scale working-memory readability scoring, executable scientific editing, and recursive continued pretraining.
+
+  Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+  AI declaration: During the preparation of this work, the author used generative AI and AI-assisted tools solely to assist with software coding and to improve manuscript readability and language clarity. After using these tools, the author reviewed, verified, and edited all code and text as needed and takes full responsibility for the content of the publication.

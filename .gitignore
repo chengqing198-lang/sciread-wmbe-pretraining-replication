@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.render-*/
+trial-*/
+/reproduced/
+/pretraining_collapse/data/
+/pretraining_collapse/tables/
+/pretraining_collapse/work_smoke/
+/pretraining_collapse/results_smoke/
+/pretraining_collapse/PHASE2_PRETRAINING_COLLAPSE_REPORT.md
