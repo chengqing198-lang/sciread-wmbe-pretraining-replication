@@ -1,0 +1,23 @@
+{
+  "ledger": {
+    "facts": [],
+    "allowed": [
+      "10",
+      "100",
+      "15mv"
+    ],
+    "citations": [],
+    "explicit": [
+      {
+        "name": "The method measured cells a hundred times faster than electrodes.",
+        "patterns": [
+          "hundred|100",
+          "faster|fold"
+        ]
+      }
+    ],
+    "bindings": []
+  },
+  "draft_friction": 0.34836058663728164,
+  "retention_floor": 0.125
+}
