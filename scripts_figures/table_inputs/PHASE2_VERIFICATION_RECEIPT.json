@@ -1,0 +1,187 @@
+{
+  "status": "VERIFIED",
+  "author": "Chenchen Wang",
+  "orcid": "0009-0005-4884-3861",
+  "email": "wangchengzhi22@mails.ucas.ac.cn",
+  "selection_mode": "awaiting_human_selection",
+  "restricted_tokens": 0,
+  "scanned_files_including_receipt": 34,
+  "upstream_mutations": 0,
+  "paper8_upstream_mutations": 0,
+  "preexisting_protected_mutations": 0,
+  "sibling_line7_concurrent_new_files": 50,
+  "upstream_files_before": 29322,
+  "upstream_files_after": 29372,
+  "unit_tests": {
+    "run": 8,
+    "failures": 0,
+    "errors": 0
+  },
+  "spark_models_evaluated": 19,
+  "figures": [
+    {
+      "variant": "A",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1368
+        ],
+        [
+          600,
+          3761,
+          5700
+        ]
+      ],
+      "pdf_sha256": "b57a53559d764167680c688c6ccee1b843879e7d2469245818206e2d416f8408",
+      "png_sha256": "fbd5a673aee2bf37f03c8b78c16307f6b2bf1920bee55d8602b30cbfdf52c536"
+    },
+    {
+      "variant": "B",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1368
+        ],
+        [
+          600,
+          3761,
+          5700
+        ]
+      ],
+      "pdf_sha256": "2ba9552ab548c4ef647957cacd5fdba5c9a9a30b3b1abe8052f05c2a870440dd",
+      "png_sha256": "1f78249ccf33d29f8d5182cd69dddb751eb7a99967e8a4636784e08bd6e0c416"
+    },
+    {
+      "variant": "C",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 98,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1368
+        ],
+        [
+          600,
+          3761,
+          5700
+        ]
+      ],
+      "pdf_sha256": "6ce72be2f8234abe7e447df3d86942b80a93bee13adab1a95108d945e535f30c",
+      "png_sha256": "3ef0db8a2054ba6e540e9d7f15ce499c1417e244ae9f684320728e80a761bf69"
+    }
+  ],
+  "artifact_sha256": {
+    "analyze_phase2_results.py": "511496e80a78f37b24d656955b9d84f3d8f0e011a9cfae867acf21e5da7653e2",
+    "data/part1_scan_receipt.json": "fca40be1b5a93d43c7f1415cbad01be65b90fb6facd5a8d443bc8f1099a05bc8",
+    "data/pretraining_12177_wmbe_v1_metrics.parquet": "7f68af36551a9c282353617db40ee2e3bd972284df0f55ade6de3d96cdeb8498",
+    "data/staged_cpt_corpora.jsonl": "dff3c58e126311e8734a9a7a5a8b861b052ebee36ca7fe8c34e3f929dcecda29",
+    "figures/Fig_Phase2_CollapseCuration_variant_A.pdf": "b57a53559d764167680c688c6ccee1b843879e7d2469245818206e2d416f8408",
+    "figures/Fig_Phase2_CollapseCuration_variant_A.png": "fbd5a673aee2bf37f03c8b78c16307f6b2bf1920bee55d8602b30cbfdf52c536",
+    "figures/Fig_Phase2_CollapseCuration_variant_B.pdf": "2ba9552ab548c4ef647957cacd5fdba5c9a9a30b3b1abe8052f05c2a870440dd",
+    "figures/Fig_Phase2_CollapseCuration_variant_B.png": "1f78249ccf33d29f8d5182cd69dddb751eb7a99967e8a4636784e08bd6e0c416",
+    "figures/Fig_Phase2_CollapseCuration_variant_C.pdf": "6ce72be2f8234abe7e447df3d86942b80a93bee13adab1a95108d945e535f30c",
+    "figures/Fig_Phase2_CollapseCuration_variant_C.png": "3ef0db8a2054ba6e540e9d7f15ce499c1417e244ae9f684320728e80a761bf69",
+    "figures/figure_checks_phase2.json": "bc84565856dae58427ab63392774bc14de6861f373b3c527fa1a1dd9289191bb",
+    "figures/render_phase2_figures.py": "d29a37b7159d84335aaff607f1d7dde4401d24a3c1908c3004dd4883185fbace",
+    "inventory_after.json": "8efcfc4bcbee4b84835e021b9caae7f5be07aa9d4526237a4a6601385c4991dc",
+    "inventory_before.json": "0ad74a188de422c5130b951b4cb97588780a3cefc82c14ad33bf654161344ccf",
+    "inventory_phase2.py": "d61cebde851538152f78f1641d6312ebf10bd3bc69fd09e92ff6b853be722c03",
+    "part1_corpus_wmbe_scan.py": "cb097d090b00ed34c0abe0cbfbb1a0f2012460f0dcda2c54836bfd3797a41922",
+    "PHASE2_PRETRAINING_COLLAPSE_REPORT.md": "0a854f1b450da5a7afb0c3d301f48c5184f1b77ac48553dccd2dc994541f57cd",
+    "results_spark_full/PHASE2_SPARK_COMPLETE_RECEIPT.json": "55c7951f2784d101bf5dcb6a8200b8c97afb8fc863ef3e54c2415ebee381356a",
+    "results_spark_full/stageA_curation_summary.json": "b3ae7c73ea741ed8a5bc19cd6169a2572e0f05c411e39ee98eb26914cec96345",
+    "results_spark_full/stageB_gradient_starvation.json": "1a3ec1a037d5c376d950c72988637712004137362cebb5b8f23cdc83834b90fd",
+    "results_spark_full/stageC_cpt_receipts.json": "ba20b785a55246d0d2d3b2b0fea42bf80edc94cec008d1799538ffc821f6d3e7",
+    "results_spark_full/stageD_checkpoint_evaluations.json": "14fe36c0e05ab87c68f42c74a6e590f796024cd1398b82ec2fdd2bdb7a08f759",
+    "spark_phase2_pipeline.py": "29a0d6bc78b3777a6c31727dd29ba86ccb0b2efde5f0527a65f948950270d64e",
+    "STYLE_PROVENANCE_PHASE2.md": "4e6475d41e576758d011701ec11981ceb60f1585648dca911863070582571cf7",
+    "tables/table1_pretraining_wmbe_cohort_summary.csv": "2d6a28dcc93eb572b0a7e47cd31e4946cbaeb09ea5319694fb81e8c59210faef",
+    "tables/table2_pretraining_wmbe_controlled_contrasts.csv": "ef1e680d5ea5cf12bc46a0b75b1d95c2d791f1a090fe419de1a55bff57cda826",
+    "tables/table3_gradient_starvation_summary.csv": "58de3ef99d5a28f266b2be89945515996e028450865d6d1d2a6e32bc028701b8",
+    "tables/table3b_gradient_paired_contrasts.csv": "91cea8807ce61d41975eedbbbd9e24f70ecad99dc510fbcf5048bc93aaa92967",
+    "tables/table4_checkpoint_seed_level_metrics.csv": "6117f0976f628894a06ac590e53eb98ca1a58bd171030374a40d27ec2cade145",
+    "tables/table5_arm_summary_dissociation_and_l3.csv": "8cface5267f3385a652f1a9e78de3794c0658150b20ffd395c1690f9c038967f",
+    "tables/table6_seed_paired_causal_contrasts.csv": "0fb67b11758a485875f301bbe6f549008ea95466be6848605abad46c7a654b75",
+    "tests/test_phase2_suite.py": "4f8ceb08ff257d8f43659e6a137b83b40032a467fc7c1484854deeb9d9e600cd",
+    "verify_phase2_hygiene.py": "e6990db8eb97c19625949775bb898ffe2caa4da3901832d934c8d3f15ce57ccf"
+  }
+}

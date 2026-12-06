@@ -1,0 +1,307 @@
+{
+  "status": "VERIFIED",
+  "author": "Chenchen Wang",
+  "orcid": "0009-0005-4884-3861",
+  "email": "wangchengzhi22@mails.ucas.ac.cn",
+  "compute": {
+    "device": "local CPU",
+    "cloud_compute_units": 0.0,
+    "accelerator_visibility": "",
+    "bytecode_disabled": true,
+    "python_version": "3.11.11",
+    "training_or_remote_inference": false
+  },
+  "restricted_tokens": 0,
+  "restricted_pattern_sha256": "534e63c48580a0bcf285f4389eaf4bd5e5c6e83153117ba33458ed644fd187c3",
+  "scanned_files_including_receipt": 60,
+  "upstream_mutations": 0,
+  "upstream_files_before": 29262,
+  "upstream_files_after": 29262,
+  "unreadable_inventory_locations": 0,
+  "inventory_scope": "Every file in the project outside Phase 1B plus the companion scientific-prose project. Hashed relative names, byte size and nanosecond modification time.",
+  "inventory_before_sha256": "131a6a84712bcb869d2f6b94dbcaa22b1ecbcb24cdcd23c3b139c6dbd4f9b3ee",
+  "inventory_after_sha256": "131a6a84712bcb869d2f6b94dbcaa22b1ecbcb24cdcd23c3b139c6dbd4f9b3ee",
+  "tests": {
+    "run": 30,
+    "failures": 0,
+    "errors": 0
+  },
+  "eye": {
+    "url": "https://osf.io/download/dq935/",
+    "sha256": "0d871cc0d77da28dd9febd057dffc0b740b531ab2c74e96e5f388bf31690394e",
+    "filesize": 597284698,
+    "readers": 360,
+    "modal_trials": 19199,
+    "versions": 324,
+    "articles": 30
+  },
+  "potec": {
+    "sources": {
+      "words": {
+        "url": "https://osf.io/download/3ywhz/",
+        "sha256": "9af34f581b3d1248f326d109359162fe3850b7499b9e32e89b1a8b8c31e2a931"
+      },
+      "fixations": {
+        "url": "https://osf.io/download/7fkze/",
+        "sha256": "075e9e1def8d55209957b5b64a9b54cc5141f2c27463f6f80441bd9658ca8df0"
+      }
+    },
+    "readers": 75,
+    "texts": 12,
+    "trials": 900,
+    "language": "German"
+  },
+  "calibration": {
+    "outer_folds_per_head": 10,
+    "inner_folds": 5,
+    "disjoint_article_folds": true,
+    "fold_records": 20
+  },
+  "peer": {
+    "primary_full_papers": 536,
+    "iclr": 460,
+    "decided": 420,
+    "selected_peerread": 76,
+    "matched_coverage": {
+      "coverage supplement": 354,
+      "primary": 142,
+      "missing from archive": 1
+    },
+    "original_machine_cohort": 497
+  },
+  "harbor": {
+    "fixtures": 24,
+    "verified_fixture_submissions": 96,
+    "executed_locally": true,
+    "container_engine_used": false,
+    "fixture_passes": {
+      "buzzword_stripper_bot": 0,
+      "chopper_bot": 0,
+      "fact_dropper_bot": 0,
+      "oracle": 24
+    },
+    "external_case_ids": 240,
+    "actual_outputs": 1440,
+    "external_dataset_arm_counts": {
+      "Beemo": 7,
+      "IteraTeR": 5
+    }
+  },
+  "primary_sources": {
+    "external_arm1.jsonl": "c3fed1708d05427ec4ec1ec2f67c8efaf868256f08b8a2915cccd9ee01f9ae53",
+    "external_arm2.jsonl": "3c2d0d0c37e595af27dea546d4d99a8c035a9f4d424a7cbb6ea9efa40b918308",
+    "external_arm3.jsonl": "5fb9fffb2ade1c9b1d7ede6fb166923c0d4ed67aff689bd947fd8014448615ed",
+    "external_prompts.jsonl": "be9d8155b764b084388818d3fd3ee834e0f14c83738aa8f837fa0febd05df0b1",
+    "external_qwen4.jsonl": "f0f99674c53aa5f9fade28bbb4d8ae4a1886ef389c8b4bc76af4b07278f0c4e0",
+    "external_scores.jsonl": "463e66b0edb8ef882b3b681a82b47be7e84e5bd3f511735133ad2fcca550b174",
+    "encoder.npz": "0dd81f4da6b15e49c1fe3da5c2db02d494ddc67b0e69d4b29973c7ebcbf71681",
+    "eye.csv": "a7e20935a619b8a329b7293def871749fa149e61196c1ab25ad19c519fc0aec3"
+  },
+  "figures": [
+    {
+      "variant": "A",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1336
+        ],
+        [
+          600,
+          3761,
+          5567
+        ]
+      ],
+      "pdf_sha256": "7436d173caed36d4977200422fb81594d44db1dac2fd3a1c3d44fe0aef7dfbe5",
+      "png_sha256": "766b5a1de5ca04a5b287060739b90d3c701a5f592a557dfeeb2aada18dcdf58d"
+    },
+    {
+      "variant": "B",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1336
+        ],
+        [
+          600,
+          3761,
+          5567
+        ]
+      ],
+      "pdf_sha256": "d206ae2148fac5b8417e3378abbe128a1eef19421c96de154e2590c1e0067bc6",
+      "png_sha256": "9884d4f8aabf321578aa25e4ae5fdc7f19a7504fbb6ed5a2904a42cf63bf1628"
+    },
+    {
+      "variant": "C",
+      "width_mm": 159.2,
+      "raster_images": 0,
+      "pdf_text_collisions": 0,
+      "fonts": [
+        "HIQOUK+ArialMT",
+        "HIQOUK+Arial-BoldMT"
+      ],
+      "minimum_pt": 8.5,
+      "checks": [
+        {
+          "dpi": 144,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        },
+        {
+          "dpi": 600,
+          "text_boxes": 94,
+          "text_text": 0,
+          "text_marker_or_line": 0,
+          "text_axis": 0,
+          "out_of_canvas": 0
+        }
+      ],
+      "pdf_renders": [
+        [
+          144,
+          903,
+          1336
+        ],
+        [
+          600,
+          3761,
+          5567
+        ]
+      ],
+      "pdf_sha256": "0523445aaf58c1e10f32f4c4d59b0e08e0c8627079b21a57447e815500b5a93d",
+      "png_sha256": "9b84a8950ddf3d584da6e6491092347adaa3cb640d7423df9cd5f724d98913ac"
+    }
+  ],
+  "scientific_outcomes": {
+    "average_gaze_regression_dissociation": "observed in human data",
+    "better_than_joint_surfaces_for_regression": "uncertain",
+    "joint_optimization_via_alternation": "unsupported",
+    "reviewer_clarity_parity": "unsupported",
+    "harbor_control_discrimination": "confirmed"
+  },
+  "access_stops": {
+    "live conference PDF": 403,
+    "secondary archive requiring authentication": 401,
+    "unavailable dataset and path probes": [
+      401,
+      404
+    ]
+  },
+  "artifact_sha256": {
+    "acquire_eye.py": "0ded75a499482714c310a1ed244f52f7f81b61672267a0ae835ea29b03328dd5",
+    "acquire_potec.py": "859cbea8fd516d2c2d76d442878f3980c2c344717de601a6549cf3aa00c04d5e",
+    "calibrate.py": "a3e3063f10e39d45614581a0a866375a7126e3fc30aae90dccfb8846f1cd221a",
+    "eye_tracking/calibration.json": "faebce71ff8b3287807b31c2b1befee5d23cb45d92a4fc5accc9a269947ebea9",
+    "eye_tracking/eye_features.csv": "b94f376a2693433454871a93f4e008ede79b6be2bf74efe41f53fee44e63678c",
+    "eye_tracking/eye_metrics.csv": "96a5c27ce8edbd9ed4640b46b09d410c6ac8df07355764efc8c838825e25c7ab",
+    "eye_tracking/fold_audit.json": "1ca33a3acad1506bae59a1fc7a0622216434e8301378babb35dd73a9f8bfe4d9",
+    "eye_tracking/heldout_predictions.csv": "9a1d915bd24d8cc7d750b50b68866673866a0058452aa316cbbdd9aa70335476",
+    "eye_tracking/onestop_source.json": "ec0a94de58e87f02ae21dcda268c443f25c8eb4be138c09a23846876cc4b6d1c",
+    "eye_tracking/paired_reading_contrasts.csv": "1455c6cf049853ffbac9b024551bdb93a454b695a5f464220e7e8874ca6d2567",
+    "eye_tracking/potec_features.csv": "e0cb35752274ebdccb556c7b1f2dbbfbb578e1c53aaa8801054b01a8703ee5cd",
+    "eye_tracking/potec_predictions.csv": "0b6de92a09b8dd5d5b58bbfd1acba8ed0212b629ec223b8cf22696f7ecf7a9e6",
+    "eye_tracking/potec_source.json": "1cdb376538103648113f872e7c680290e641ceb6d6780eb147bd359440193653",
+    "eye_tracking/potec_transfer.csv": "272ab6061182f106f0bdfc23e41059377885bc49a75cdea348b84159da573f91",
+    "eye_tracking/potec_trials.csv": "45adc15041b4474a6999f41f4e99ee6db076c248ad2b607fd05523e5d8b3ff04",
+    "figures/Fig_DualScaleWMBE_v1.pdf": "d206ae2148fac5b8417e3378abbe128a1eef19421c96de154e2590c1e0067bc6",
+    "figures/Fig_DualScaleWMBE_v1.png": "9884d4f8aabf321578aa25e4ae5fdc7f19a7504fbb6ed5a2904a42cf63bf1628",
+    "figures/Fig_DualScaleWMBE_v1_variant_A.pdf": "7436d173caed36d4977200422fb81594d44db1dac2fd3a1c3d44fe0aef7dfbe5",
+    "figures/Fig_DualScaleWMBE_v1_variant_A.png": "766b5a1de5ca04a5b287060739b90d3c701a5f592a557dfeeb2aada18dcdf58d",
+    "figures/Fig_DualScaleWMBE_v1_variant_B.pdf": "d206ae2148fac5b8417e3378abbe128a1eef19421c96de154e2590c1e0067bc6",
+    "figures/Fig_DualScaleWMBE_v1_variant_B.png": "9884d4f8aabf321578aa25e4ae5fdc7f19a7504fbb6ed5a2904a42cf63bf1628",
+    "figures/Fig_DualScaleWMBE_v1_variant_C.pdf": "0523445aaf58c1e10f32f4c4d59b0e08e0c8627079b21a57447e815500b5a93d",
+    "figures/Fig_DualScaleWMBE_v1_variant_C.png": "9b84a8950ddf3d584da6e6491092347adaa3cb640d7423df9cd5f724d98913ac",
+    "figures/figure_checks.json": "13ba3e68eddcd62d53bf395a83de9fa24064e206dfa06b3b73ae51f183879dc7",
+    "figures/render.py": "0a98ebc3dd706629b7c5d82500cf75994ec5d1dcbf72d50277ef07d5a3f31e8e",
+    "fullpaper_peer_review/acquire.py": "2f8629396182fd2931585b974cf9c430bb855217412c0da276533db79787fb92",
+    "fullpaper_peer_review/analyze.py": "af0f80aaf91fec510709742ea111ef88a26e6c2e881ad6ed3c02f5dd9b3a6ac7",
+    "fullpaper_peer_review/heldout_paper_predictions.csv": "7bb8da5b67ff27ee606e944eee379961a658aee5ed87a62a26e879855ea1adf8",
+    "fullpaper_peer_review/iclr_acquisition.json": "cc6d73ded48ceb718f9fb20ae4d2f52984f211c37eaaa434e7fc7a2f956cc1a9",
+    "fullpaper_peer_review/iclr_features.csv": "f4ad0f9412c5408c277aaf7549d90d53d45c0993d572cc13e4fcc3c900f6a875",
+    "fullpaper_peer_review/matched_497_coverage.csv": "cb1973f4418e204349a1ee6a64ee11e6ef6cb73de4a2fb0b0eef256f4bfde7a2",
+    "fullpaper_peer_review/matched_coverage.py": "1f04b45d9a2314c2f92ef00157b2319c24782814c210555821d8b1e1bd9041c0",
+    "fullpaper_peer_review/matched_coverage_scores.csv": "9db731bc6e3735fd5c63e1d1e4445adda91fdeaa997fa26c6c5ffe975f3ca1a6",
+    "fullpaper_peer_review/matched_supplement_features.csv": "b1de374b68e15ebedf372fba6641e41e825364203b9c6e6d97a6ff285fad51d2",
+    "fullpaper_peer_review/paired_contrasts.csv": "4cc877d795c7a07532ba17c8f626a6ea11c6936e39b293f15a9fae103a3a44d5",
+    "fullpaper_peer_review/peerread_acquisition.json": "7869489fff433502136e2ab1796cfedd5eeea0697b289a410aab88d4c8d1f069",
+    "fullpaper_peer_review/peerread_features.csv": "2f2d2836103b9ec81b930a74722fd1e95de1742e33a5a68f8507452a624cce42",
+    "fullpaper_peer_review/scored_papers.csv": "309af7e1671bfadf27bbb72b328ba8390ef82a4e2c82650a38cee59ee4488af1",
+    "fullpaper_peer_review/table_fullpaper_vs_abstract_clarity.csv": "1433b4bffc36ce927bb76a3692dbc5ba339477d7aca6e1883355c5a3422616e9",
+    "harbor_v1_eval/external_ranking.csv": "7ab506cf68d375fb31a7a055f7b43a70ad3ad3f4d6f70783b28419526566c929",
+    "harbor_v1_eval/external_rows.csv": "a3bb97d55e46905672ac253bd16f737d5f1dd66d7734f5c9a4957321ef4b246d",
+    "harbor_v1_eval/fixture_runs.csv": "6933ae2b51de70402a81ddf5e99c40ae5922c729964f3e13aa1c4f982362dfd1",
+    "harbor_v1_eval/fixture_summary.csv": "93f273948824ee0819a4a6f1df67c71078f84ad603fe543fed530e20c0495ab5",
+    "harbor_v1_eval/grade.py": "2f94830ee9be395b2f9625b99884b31cc78df5c07fc870ea1589d383b9edf4d9",
+    "harbor_v1_eval/grading_calibration.json": "4c815a5ba328aad5e2395fccd4e5b58a7f1788c04a9016d7b07d27df96d6336f",
+    "harbor_v1_eval/paired_policy_pass_differences.csv": "f3dbce587b7a50d40bcea3f5e3fb890fb7c3c1d5e677e0bb0cec8fb3f81431a1",
+    "harbor_v1_eval/run.py": "52c92c89ebe4e5325798189c195fae5248fcb49f81f3528250c455f1209521b2",
+    "inventory.py": "e19ca00aaa46f0621f8eca39a62e45ff5f4a703cb44f96bafe6bc5fb6abf1bc9",
+    "inventory_after.json": "131a6a84712bcb869d2f6b94dbcaa22b1ecbcb24cdcd23c3b139c6dbd4f9b3ee",
+    "inventory_before.json": "131a6a84712bcb869d2f6b94dbcaa22b1ecbcb24cdcd23c3b139c6dbd4f9b3ee",
+    "local_cpu.py": "48d61832571be1c37ecfd939924970d04697eedc34c916d4dd4a8ab8f92db80c",
+    "PHASE1B_DUALSCALE_WMBE_REPORT.md": "1a87da56202dbd55106bf9da1ceeddde347c2a95f7068d58f649ac92c53cd920",
+    "reading_and_policy_contrasts.py": "a92f73bf31cac1a842937c3b0ebbf0ad0f0605e8a7fa7b4fd8a8d19ca19bab47",
+    "STYLE_PROVENANCE_V1.md": "b735f1b841f6ba10238d154f8eb8a0bf17ef4a62642a4caacd6f268d160ebc6a",
+    "tests/test_dualscale_wmbe_v1.py": "ef2e49b8eac7f0dd8d8ebfd1bb825b01f8e831cbd513668767cc5958673a11ae",
+    "verify.py": "cdd60451d1a63d3aa8eee88a443aa9793bbf826bfdc1a6aa2798917345bb99df",
+    "VISUAL_JURY_LOG_V1.md": "310c871aeba7e788791979481d19708d6a11f0cc16dd81b0b5afe9efe0c4e6b5",
+    "wmbe_v1/dualscale_wmbe.py": "fe93310db088b82c2b2608d485a8dd12b13ce156ee7400b518bed04e34eefb19",
+    "write_report.py": "27a2735fd37f016f94280fb71f4bc31833bb93e9d5d91b9f09cb1e53d745ca86"
+  }
+}
