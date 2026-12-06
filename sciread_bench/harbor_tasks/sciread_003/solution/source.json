@@ -1,0 +1,12 @@
+{
+  "draft": "Hi there, young explorers! Today, we're going to learn about an amazing creature that lives in our oceans: the blue whale! Can you imagine an animal that's bigger than our classroom? That's how big a blue whale is! They can grow up to 100 feet long, which is longer than our school bus. Wow! Blue whales live in all the world's oceans, but they like to stay in cold waters where they can find their favorite food: tiny creatures called krill. Krill are like little shrimps that swim in the ocean, and blue whales love to eat them. In fact, they can eat millions of krill in one day! That's a lot of food! Blue whales have a special way of eating too. They have a big mouth that can open up very wide, and they have baleen which helps them filter the krill from the water. It's like a big net that catches all the yummy food. Aren't blue whales amazing? They're the biggest animals in the world, and they eat so much food! But they're also very gentle, and they like to swim slowly through the ocean, enjoying their krill snacks.",
+  "title": "I want you to write a paragraph that explains blue whales, and please include the following details:\n- From the point of view of a kindergarten teacher\n- Where blue whale",
+  "record": "758",
+  "license": "MIT",
+  "source": "https://huggingface.co/datasets/toloka/beemo",
+  "authors": [
+    "Toloka"
+  ],
+  "provenance": "Actual machine response and expert edit. Controlled boundary noise added to the response.",
+  "category": "cat1_expert_postedit"
+}
