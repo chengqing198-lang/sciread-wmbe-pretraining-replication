@@ -1,0 +1,12 @@
+{
+  "draft": "Ostriches are large flightless birds that are the heaviest living birds and lay the largest eggs of any land animal. They can run at incredible speeds of up to 70 km/h (43.5 mph), making them the fastest birds on land. Ostriches are farmed in various parts of the world, with significant industries in the Philippines and Namibia. Their leather and large feathers have commercial value. Ostriches belong to the Struthio genus in the Struthioniformes order, which is part of the ratite group of flightless birds that includes emus, rheas, cassowaries, and kiwis. There are two living ostrich species: the common ostrich found in large areas of sub-Saharan Africa and the Somali ostrich native to the Horn of Africa. Ostriches used to be prevalent in the Arabian Peninsula and Asia, as far as Mongolia during the Late Pleistocene and possibly into the Holocene.",
+  "title": "Can you give me a quick rundown on Ostriches as large flightless birds from this text?\n\nTake the information for the summary from the text below:\n\nOstriches are large fli",
+  "record": "1983",
+  "license": "MIT",
+  "source": "https://huggingface.co/datasets/toloka/beemo",
+  "authors": [
+    "Toloka"
+  ],
+  "provenance": "Actual machine response and expert edit. Controlled boundary noise added to the response.",
+  "category": "cat1_expert_postedit"
+}
