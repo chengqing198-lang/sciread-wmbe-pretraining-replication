@@ -1,0 +1,25 @@
+{
+  "title": "National and regional seasonal dynamics of all-cause and cause-specific mortality in the USA from 1980 to 2016",
+  "authors": [
+    "Parks RM, Bennett JE, Foreman KJ, Toumi R, Ezzati M."
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "draft": "In temperate climates, winter deaths exceed summer ones. However, there is limited information on the timing and the relative magnitudes of maximum and minimum mortality, by local climate, age group, sex and medical cause of death. We used geo-coded mortality data and wavelets to analyse the seasonality of mortality by age group and sex from 1980 to 2016 in the USA and its subnational climatic regions. Death rates in men and women ≥ 45 years peaked in December to February and were lowest in June to August, driven by cardiorespiratory diseases and injuries. In these ages, percent difference in death rates between peak and minimum months did not vary across climate regions, nor changed from 1980 to 2016. Under five years, seasonality of all-cause mortality largely disappeared after the 1990s. In adolescents and young adults, especially in males, death rates peaked in June/July and were lowest in December/January, driven by injury deaths.",
+  "doi": "10.7554/elife.35500",
+  "pmcid": "PMC6207431",
+  "xml_sha256": "a21350bd6a740c3f746860bd6c7779ef4375aad70b21b9f6446d390e6b7c8f16",
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6207431/fullTextXML",
+  "source_group": "563ed35d1720d14892621fd8",
+  "explicit": [
+    {
+      "name": "The mortality series spans 1980 to 2016.",
+      "patterns": [
+        "1980",
+        "2016"
+      ]
+    }
+  ],
+  "provenance": "BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.",
+  "digest_paragraphs": 4,
+  "category": "cat2_lay_adaptation"
+}
