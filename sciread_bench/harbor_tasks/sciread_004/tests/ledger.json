@@ -1,0 +1,33 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "59",
+        "contexts": [
+          [
+            "exceeding",
+            "feet"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "14",
+      "18",
+      "1925",
+      "22",
+      "43",
+      "45",
+      "59",
+      "600kg",
+      "71"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": [
+      "59feet"
+    ]
+  },
+  "draft_friction": 0.26955970054444167,
+  "retention_floor": 0.125
+}
