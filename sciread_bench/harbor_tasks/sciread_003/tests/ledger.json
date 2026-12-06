@@ -1,0 +1,32 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "100",
+        "contexts": [
+          [
+            "blue",
+            "bus",
+            "feet",
+            "grow",
+            "huge",
+            "long",
+            "longer",
+            "school",
+            "whales"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "100"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": [
+      "100feet"
+    ]
+  },
+  "draft_friction": 0.4554414241246981,
+  "retention_floor": 0.125
+}
