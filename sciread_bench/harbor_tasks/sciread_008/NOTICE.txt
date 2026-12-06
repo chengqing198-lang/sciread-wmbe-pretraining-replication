@@ -1,0 +1,8 @@
+Multi-view light-sheet imaging and tracking with the MaMuT software reveals the cell lineage of a direct developing arthropod limb
+
+Source authors: Carsten Wolff, Jean-Yves Tinevez, Tobias Pietzsch, Evangelia Stamataki, Benjamin Harich, Léo Guignard, Stephan Preibisch, Spencer Shorte, Philipp J Keller, Pavel Tomancak, Anastasios Pavlopoulos
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5929908.1/PMC5929908.1.xml
+
+License: http://creativecommons.org/licenses/by/4.0/
+
+BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.
