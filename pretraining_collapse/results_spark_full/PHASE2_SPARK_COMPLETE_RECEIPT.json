@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GB10",
+  "n_checkpoints_evaluated": 19,
+  "stageA_curation": {
+    "n_passages": 600,
+    "accepted_rate": 0.505,
+    "gate0_conservation_rate": 1.0,
+    "mean_before_iqr": 10.42125,
+    "mean_after_iqr": 10.596666666666666,
+    "mean_before_wmbe": 0.5829467885074593,
+    "mean_after_wmbe": 0.6100791826971981,
+    "mean_before_ungrounded": 0.4487777777777778,
+    "mean_after_ungrounded": 0.32486507936507936
+  },
+  "stageB_gradient_summary": {
+    "Arm_H_Human": {
+      "n_passages": 120,
+      "long_range_nll_gain_mean": 0.24243341783682507,
+      "long_range_nll_gain_se": 0.03631023205342787,
+      "l3_to_l1_grad_ratio_mean": 0.36772162516813084,
+      "l3_to_l1_grad_ratio_se": 0.009233597277366262,
+      "upper_qk_grad_norm_mean": 4.865208752591085,
+      "lower_mlp_grad_norm_mean": 14.278399276032655
+    },
+    "Arm_M_MetaRater": {
+      "n_passages": 120,
+      "long_range_nll_gain_mean": 0.4142597729961077,
+      "long_range_nll_gain_se": 0.0709910188151025,
+      "l3_to_l1_grad_ratio_mean": 0.3230468724869667,
+      "l3_to_l1_grad_ratio_se": 0.011872465822004727,
+      "upper_qk_grad_norm_mean": 6.648328523504991,
+      "lower_mlp_grad_norm_mean": 24.911770538167385
+    },
+    "Arm_S1_RawSynthetic": {
+      "n_passages": 120,
+      "long_range_nll_gain_mean": 0.6057130798697472,
+      "long_range_nll_gain_se": 0.07390574736821189,
+      "l3_to_l1_grad_ratio_mean": 0.35115376543134175,
+      "l3_to_l1_grad_ratio_se": 0.008926511497198126,
+      "upper_qk_grad_norm_mean": 8.137983397051922,
+      "lower_mlp_grad_norm_mean": 24.496745047131775
+    },
+    "Arm_R1_CuratedSynthetic": {
+      "n_passages": 120,
+      "long_range_nll_gain_mean": 0.5617088049650192,
+      "long_range_nll_gain_se": 0.06951004457357848,
+      "l3_to_l1_grad_ratio_mean": 0.3357541327851491,
+      "l3_to_l1_grad_ratio_se": 0.009105188536000472,
+      "upper_qk_grad_norm_mean": 7.175899004530297,
+      "lower_mlp_grad_norm_mean": 22.676575881162968
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "n_passages": 600,
+  "accepted_rate": 0.505,
+  "gate0_conservation_rate": 1.0,
+  "mean_before_iqr": 10.42125,
+  "mean_after_iqr": 10.596666666666666,
+  "mean_before_wmbe": 0.5829467885074593,
+  "mean_after_wmbe": 0.6100791826971981,
+  "mean_before_ungrounded": 0.4487777777777778,
+  "mean_after_ungrounded": 0.32486507936507936
+}
