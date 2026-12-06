@@ -1,0 +1,27 @@
+{
+  "ledger": {
+    "facts": [
+      {
+        "quantity": "43.5",
+        "contexts": [
+          [
+            "birds",
+            "fastest",
+            "land",
+            "making",
+            "mph"
+          ]
+        ]
+      }
+    ],
+    "allowed": [
+      "43.5",
+      "70km"
+    ],
+    "citations": [],
+    "explicit": [],
+    "bindings": []
+  },
+  "draft_friction": 0.6002140742983693,
+  "retention_floor": 0.0
+}
