@@ -1,0 +1,8 @@
+National and regional seasonal dynamics of all-cause and cause-specific mortality in the USA from 1980 to 2016
+
+Source authors: Parks RM, Bennett JE, Foreman KJ, Toumi R, Ezzati M.
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6207431/fullTextXML
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.
