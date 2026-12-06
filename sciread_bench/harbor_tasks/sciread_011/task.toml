@@ -1,0 +1,28 @@
+schema_version = "1.4"
+artifacts = ["/workspace/submission/revised.md"]
+
+[task]
+name = "sciread/sciread-011"
+id = "sciread_011"
+category = "cat2_lay_adaptation"
+difficulty = "hard"
+authors = [{ name = "Chenchen Wang", email = "wangchengzhi22@mails.ucas.ac.cn" }]
+
+[metadata]
+category = "cat2_lay_adaptation"
+difficulty = "hard"
+
+[agent]
+timeout_sec = 180
+
+[verifier]
+timeout_sec = 180
+environment_mode = "separate"
+user = "root"
+
+[environment]
+network = false
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+timeout_sec = 180

@@ -1,0 +1,8 @@
+Optical estimation of absolute membrane potential using fluorescence lifetime imaging
+
+Source authors: Julia R Lazzari-Dean, Anneliese MM Gest, Evan W Miller
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6814365.1/PMC6814365.1.xml
+
+License: http://creativecommons.org/licenses/by/4.0/
+
+BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.
