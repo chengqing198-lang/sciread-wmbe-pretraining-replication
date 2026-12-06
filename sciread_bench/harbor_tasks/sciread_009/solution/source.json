@@ -1,0 +1,26 @@
+{
+  "title": "Shared neural underpinnings of multisensory integration and trial-by-trial perceptual recalibration in humans",
+  "authors": [
+    "Hame Park",
+    "Christoph Kayser"
+  ],
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "draft": "Perception adapts to mismatching multisensory information, both when different cues appear simultaneously and when they appear sequentially. While both multisensory integration and adaptive trial-by-trial recalibration are central for behavior, it remains unknown whether they are mechanistically linked and arise from a common neural substrate. To relate the neural underpinnings of sensory integration and recalibration, we measured whole-brain magnetoencephalography while human participants performed an audio-visual ventriloquist task. Using single-trial multivariate analysis, we localized the perceptually-relevant encoding of multisensory information within and between trials. While we found neural signatures of multisensory integration within temporal and parietal regions, only medial superior parietal activity encoded past and current sensory information and mediated the perceptual recalibration within and between trials. These results highlight a common neural substrate of sensory integration and perceptual recalibration, and reveal a role of medial parietal regions in linking present and previous multisensory evidence to guide adaptive behavior.",
+  "doi": "10.7554/elife.47001",
+  "pmcid": "PMC6660215",
+  "xml_sha256": "c789d5c7cb3bccf9436c4461f27f89a31791c45f1b36eda21651ce24ecdcfeb0",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6660215.1/PMC6660215.1.xml",
+  "source_group": "1f8759908e13f50b6f4ae885",
+  "explicit": [
+    {
+      "name": "Only one area retains the combined sensory representation.",
+      "patterns": [
+        "\\bone\\b|\\b1\\b",
+        "(?:maintain|retain|represent)"
+      ]
+    }
+  ],
+  "provenance": "BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.",
+  "digest_paragraphs": 3,
+  "category": "cat2_lay_adaptation"
+}
