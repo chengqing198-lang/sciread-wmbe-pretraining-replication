@@ -1,0 +1,8 @@
+{
+  "component": "wild_seq_es / projection and five residual convolutions",
+  "training_n": 24308,
+  "checkpoint_sha256": "5e326d245bce84021edc8fc8066e19f38980087dd577c5ca2024f1eef66fce30",
+  "channels_source_sha256": "0edd621e1b133dd47207fbf4328597261362c0b0d02a6303637a96fae8c01dd7",
+  "vocabulary_source_sha256": "37d4224afe668111e2ab252864abff529b5a17c169db3ec10ad019856ffe5dea",
+  "arrays_sha256": "0dd81f4da6b15e49c1fe3da5c2db02d494ddc67b0e69d4b29973c7ebcbf71681"
+}
