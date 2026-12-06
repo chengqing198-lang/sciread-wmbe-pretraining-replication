@@ -1,0 +1,8 @@
+MicroRNAs mediate precise control of spinal interneuron populations to exert delicate sensory-to-motor outputs
+
+Source authors: Shih-Hsin Chang, Yi-Ching Su, Mien Chang, Jun-An Chen
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8075582.1/PMC8075582.1.xml
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+BioLaySumm title matched to the original publisher abstract and eLife digest. The fact brief names a protected finding.
