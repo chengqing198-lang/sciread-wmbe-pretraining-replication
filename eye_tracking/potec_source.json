@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "words": {
+      "url": "https://osf.io/download/3ywhz/",
+      "sha256": "9af34f581b3d1248f326d109359162fe3850b7499b9e32e89b1a8b8c31e2a931"
+    },
+    "fixations": {
+      "url": "https://osf.io/download/7fkze/",
+      "sha256": "075e9e1def8d55209957b5b64a9b54cc5141f2c27463f6f80441bd9658ca8df0"
+    }
+  },
+  "readers": 75,
+  "texts": 12,
+  "trials": 900,
+  "language": "German"
+}
